@@ -119,14 +119,24 @@ python main.py
 
 ## Screenshots
 
-Place screenshots in the `assets/` folder.
+### Main Dashboard
 
-Suggested files:
+![Dashboard](assets/dashboard.png)
 
-- `assets/dashboard.png`
-- `assets/device-scanner.png`
-- `assets/packet-loss-alert.png`
-- `assets/about-section.png`
+### Graph Analytics
+
+![Graphs](assets/graphs.png)
+
+### High Ping Alert
+
+![High Ping Alert](assets/high-ping-alert.png)
+
+### Critical Packet Loss Alert
+
+![Critical Packet Loss Alert](assets/critical-packet-loss-alert.png)
+
+
+
 
 ## Logs
 
